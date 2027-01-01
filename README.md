@@ -101,8 +101,8 @@ Check with `ollama ps` while the model is loaded. The `PROCESSOR` column shows w
 **3. Get the code**
 
 ```powershell
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/dev-praj/Jarvis.git
+cd Jarvis
 ```
 
 **4. Create a virtual environment and install packages**
